@@ -58,7 +58,7 @@ public class ShrinkGCTest extends TestBase {
                 "GC.elastic_max_heap (4194304K->516096K)(4194304K)",
                 "GC.elastic_max_heap success"
             };
-	}
+        }
         Test("-XX:+UseParallelGC", "500M", "false", contains2, null);
 
         // CMS
@@ -83,7 +83,7 @@ public class ShrinkGCTest extends TestBase {
                 "GC.elastic_max_heap (4194304K->516096K)(4194304K)",
                 "GC.elastic_max_heap success"
             };
-	}
+        }
         Test("-XX:+UseConcMarkSweepGC", "500M", "false", contains4, null);
 
         // G1GC
@@ -112,7 +112,7 @@ public class ShrinkGCTest extends TestBase {
                 "GC.elastic_max_heap (4194304K->57344K)(4194304K)",
                 "GC.elastic_max_heap success"
             };
-	}
+        }
         Test("-XX:+UseG1GC", "50M", "false", contains6, null);
         String[] contains7 = {
             "G1_ElasticMaxHeapOp heap after Young GC",
@@ -131,7 +131,7 @@ public class ShrinkGCTest extends TestBase {
                 "GC.elastic_max_heap (4194304K->57344K)(4194304K)",
                 "GC.elastic_max_heap success"
             };
-	}
+        }
         String[] not_contains7 = {
             "G1_ElasticMaxHeapOp heap after Full GC"
         };

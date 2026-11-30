@@ -77,7 +77,7 @@ public class RuntimeMemoryTest extends TestBase {
                 "GC.elastic_max_heap (2097152K->106496K)(2097152K)",
                 "GC.elastic_max_heap success"
             };
-	}
+        }
         resizeAndCheck(pid, "100M", contains1, null);
         max = r.maxMemory() / M;
         total = r.totalMemory() / M;
