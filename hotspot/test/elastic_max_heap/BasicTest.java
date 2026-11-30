@@ -84,7 +84,7 @@ public class BasicTest extends TestBase {
                     "GC.elastic_max_heap success",
                     "GC.elastic_max_heap (516096K->819200K)(1048576K)",
                 };
-	    }
+            }
             resizeAndCheck(pid, "800M", contains2, null);
 
             // expand to 2G should fail
@@ -117,7 +117,7 @@ public class BasicTest extends TestBase {
                     "GC.elastic_max_heap success",
                     "GC.elastic_max_heap (1048576K->311296K)(1048576K)",
                 };
-	    }
+            }
             resizeAndCheck(pid, "314572799", contains5, null);
         } finally {
             p.destroy();

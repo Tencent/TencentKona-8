@@ -83,8 +83,8 @@ inline void PSScavenge::copy_and_push_safe_barrier(PSPromotionManager* pm,
   }
 #else
   oop new_obj = o->is_forwarded()
-	 ? o->forwardee()
-	 : pm->copy_to_survivor_space<promote_immediately>(o);
+        ? o->forwardee()
+        : pm->copy_to_survivor_space<promote_immediately>(o);
 #endif
 
 #ifndef PRODUCT
@@ -93,7 +93,7 @@ inline void PSScavenge::copy_and_push_safe_barrier(PSPromotionManager* pm,
 #if defined LOONGARCH64
   if (TraceScavenge && m->is_marked()) {
 #else
-  if (TraceScavenge && o->is_forwarded()) {
+  if (TraceScavenge &&  o->is_forwarded()) {
 #endif
     gclog_or_tty->print_cr("{%s %s " PTR_FORMAT " -> " PTR_FORMAT " (%d)}",
        "forwarding",

@@ -86,7 +86,6 @@
 # include "nativeInst_loongarch.hpp"
 # include "vmreg_loongarch.inline.hpp"
 #endif
-
 #ifdef COMPILER1
 #include "c1/c1_Runtime1.hpp"
 #endif
@@ -225,6 +224,7 @@ void SharedRuntime::print_ic_miss_histogram() {
   }
 }
 #endif // PRODUCT
+
 #if INCLUDE_ALL_GCS
 
 // G1 write-barrier pre: executed before a pointer store.

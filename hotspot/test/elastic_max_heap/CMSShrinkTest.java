@@ -48,7 +48,7 @@ public class CMSShrinkTest extends TestBase {
                 "GC.elastic_max_heap (2097152K->106496K)(4194304K)",
                 "GC.elastic_max_heap success"
             };
-	}
+        }
         Test("-XX:+UseConcMarkSweepGC", "100M", contains1, null);
     }
 
